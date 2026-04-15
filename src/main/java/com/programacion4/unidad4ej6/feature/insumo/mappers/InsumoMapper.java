@@ -2,15 +2,12 @@ package com.programacion4.unidad4ej6.feature.insumo.mappers;
 
 import java.math.BigDecimal;
 
-import com.programacion4.unidad4ej6.feature.insumo.models.HistorialPrecio;
 import com.programacion4.unidad4ej6.feature.insumo.models.Insumo;
-import com.programacion4.unidad4ej6.feature.insumo.models.MovimientoStock;
 import com.programacion4.unidad4ej6.feature.insumo.dtos.response.InsumoResponseDTO;
 
 import java.util.stream.Collectors;
 import java.util.ArrayList;
 
-import com.programacion4.unidad4ej6.feature.insumo.dtos.request.InsumoCreateDTO;
 import com.programacion4.unidad4ej6.feature.insumo.dtos.response.HistorialPrecioResponseDTO;
 
 public class InsumoMapper {
